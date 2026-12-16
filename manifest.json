@@ -8,11 +8,11 @@
       "license": "CC BY-SA 4.0",
       "homepage": "https://jitendex.org",
       "upstream_repo": "stephenmk/stephenmk.github.io",
-      "upstream_tag": "2026.10.03.0",
+      "upstream_tag": "2026.11.23.0",
       "upstream_asset": "jitendex-yomitan.zip",
       "payload_version": 4,
       "counts": {
-        "terms": 436555,
+        "terms": 437367,
         "meta": 0,
         "freq": 0,
         "pitch": 0,
@@ -20,10 +20,10 @@
         "media": 250
       },
       "file": "jitendex.hoshi.zst",
-      "size": 99927444,
-      "sha256": "2bf43f09ac0f65663a60527f2aed69d6c608a07c58baeebcac9fdb012957037e",
-      "zst_size": 54564471,
-      "zst_sha256": "59f95f78b7c2a3b7b55bf143b86147f7530fdb5f469fe4287da2dd703982ad3b"
+      "size": 100521876,
+      "sha256": "8480876565ba18e02f6bd6b9d254f463bce176b1bf81d1ccf1c4631332652a3f",
+      "zst_size": 55162974,
+      "zst_sha256": "3192444b462d1b8cab8acd4aff42e1df9210a860441a298c0c208fc21f23037e"
     },
     {
       "name": "jmdict-english",
@@ -32,11 +32,11 @@
       "license": "CC BY-SA 4.0",
       "homepage": "https://www.edrdg.org/jmdict/j_jmdict.html",
       "upstream_repo": "yomidevs/jmdict-yomitan",
-      "upstream_tag": "2026-11-15",
+      "upstream_tag": "2026-12-14",
       "upstream_asset": "JMdict_english.zip",
       "payload_version": 4,
       "counts": {
-        "terms": 527868,
+        "terms": 529822,
         "meta": 0,
         "freq": 0,
         "pitch": 0,
@@ -44,10 +44,10 @@
         "media": 0
       },
       "file": "jmdict-english.hoshi.zst",
-      "size": 72752512,
-      "sha256": "08b39f44bbb37e3892f1c022c292596a9457d9ed0dee4c1814fc8c292932b5ad",
-      "zst_size": 27156136,
-      "zst_sha256": "481a02ea17699c1606feae5b273f8e5e86e1457269d7a227efe2040e25b029ec"
+      "size": 73373376,
+      "sha256": "8c866722dd6975cc62abbcc9258cd203df05a5285f5c2c96d522317155b768bd",
+      "zst_size": 27142093,
+      "zst_sha256": "b9d6638b65a4cbe68575f2b4c874db172957f93d9bd52db3e6c9320ede10a16f"
     },
     {
       "name": "jmnedict",
@@ -56,11 +56,11 @@
       "license": "CC BY-SA 4.0",
       "homepage": "https://www.edrdg.org/enamdict/enamdict_doc.html",
       "upstream_repo": "yomidevs/jmdict-yomitan",
-      "upstream_tag": "2026-11-15",
+      "upstream_tag": "2026-12-14",
       "upstream_asset": "JMnedict.zip",
       "payload_version": 4,
       "counts": {
-        "terms": 668033,
+        "terms": 668050,
         "meta": 0,
         "freq": 0,
         "pitch": 0,
@@ -68,10 +68,10 @@
         "media": 0
       },
       "file": "jmnedict.hoshi.zst",
-      "size": 75579776,
-      "sha256": "d429ebcc7fea00c9299ec4ad6018ecdcb182434f8f11cc50b16b43bf0b0cd2b5",
-      "zst_size": 23749739,
-      "zst_sha256": "3891bc61f679aadcc1b30bc8266c56b858d2674245e4d9feda18f8805e8408df"
+      "size": 75581056,
+      "sha256": "2fee18276c0823b58b2984a47ea858399fecdf29c66ddb8f1fd1cf37f7b33102",
+      "zst_size": 23743431,
+      "zst_sha256": "e382cdbfb9b1065fdad3cdc4e83dfee0d91ea6f6cef29c3961c11f2eb68ba0a2"
     },
     {
       "name": "kanjidic2",
@@ -80,7 +80,7 @@
       "license": "CC BY-SA 4.0",
       "homepage": "https://www.edrdg.org/wiki/index.php/KANJIDIC_Project",
       "upstream_repo": "yomidevs/jmdict-yomitan",
-      "upstream_tag": "2026-11-15",
+      "upstream_tag": "2026-12-14",
       "upstream_asset": "KANJIDIC_english.zip",
       "payload_version": 3,
       "counts": {
@@ -93,9 +93,9 @@
       },
       "file": "kanjidic2.hoshi.zst",
       "size": 3079184,
-      "sha256": "fc6b51d012e717acd751181f86fbfa13098c0743102585d5a5a5657e5426517c",
-      "zst_size": 753868,
-      "zst_sha256": "4cd54349cf79b1b4b844080644eb9e75e8d1dde73ca19d38d6cf88bc8ab9058b"
+      "sha256": "08a28f02a32172e847f549eacad79bd2a440e0446716e1d0a4237d932468e9a8",
+      "zst_size": 753874,
+      "zst_sha256": "7c2967aa3c3b7ffd526157b165ed77ba22393e0c89dab0540c5b6afb3cef0edb"
     },
     {
       "name": "wiktionary-ja-en",
@@ -117,9 +117,9 @@
       },
       "file": "wiktionary-ja-en.hoshi.zst",
       "size": 104784256,
-      "sha256": "f645baae992f9ce3c1b662628e6c4c7993541e3dce77bdb026dda6dfe5ee4c8e",
+      "sha256": "768962cc8c4703dad1d5ff638937215b1c4e413641abfed7bd7f4b40be45ed6d",
       "zst_size": 35764351,
-      "zst_sha256": "3b26af24cd88c032f2e2be85a6ce904c895d5c79f3f838ba6a8e9f6dd9e30960"
+      "zst_sha256": "0628728b7f1910d5e0ca767fbce050fba5ec1e0e25e443ae47d95e424db63caa"
     },
     {
       "name": "wiktionary-ja-en-ipa",
@@ -141,9 +141,9 @@
       },
       "file": "wiktionary-ja-en-ipa.hoshi.zst",
       "size": 12117136,
-      "sha256": "7f13753d15147883494e6b6733c0020298b450a1fb3972ff6a0ffad3c78d1240",
-      "zst_size": 1734710,
-      "zst_sha256": "0abb821cadf6eb572c5e9f694cf5e62b64b116ca0ee7d680ee2d0e4488f49eb7"
+      "sha256": "7cac9e12f750cf82e1e1796727e6038fbbc2086cf5c8a232a1fde52cae7c60a6",
+      "zst_size": 1735777,
+      "zst_sha256": "ac68f15ab99a0b603a60552926fec0235871bb5b5ce8fc916b563387ad1bf622"
     }
   ]
 }
